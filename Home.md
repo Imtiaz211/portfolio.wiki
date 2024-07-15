@@ -1,17 +1,17 @@
-Imtiaz Ahmad                                                            	Mobile: +91 7032524942
-# 716/c Annasandrapalya					Email:[imtiazahmad211@gmail.com](mailto:imtiazahmad211@gmail.com)
+## Imtiaz Ahmad                                                            	Mobile: +91 7032524942
+### 716/c Annasandrapalya					Email:[imtiazahmad211@gmail.com](mailto:imtiazahmad211@gmail.com)
 Vimanapur, Bengaluru
 Karnataka 560017
 										
 
-CAREER OBJECTIVE												
+## CAREER OBJECTIVE												
 I seek a job as a Software engineer where i can use my strong organizational and technical skills to contribute to the company success. my knowledge of SwiftUI, Swift, and Objective-C. I wish to contribute towards organization goals through my technical skills, hard work, and creativity.
 
-PROFESSIONAL SUMMERY										
+## PROFESSIONAL SUMMERY										
 
 An iOS application developer with 7.11 years rich experience. Application maintenance, working with clients, business manager and technical team for executing concurrent projects. Proficiency in technical documentation, design, development and troubleshooting for iOS application development with SwiftUI , Swift, Combine framework, Objective-C, Core-data, JSON, Facebook (SDK), Twitter (SDK), XML, Firebase (SDK) etc.
 
-PROJECTS													
+## PROJECTS													
 
 1.	GlobeOne: Manage data, buy load/promo, earn points, pay bills and redeem exciting rewards on your Globe/TM accounts with GlobeOne Super App, your digital life companion!
 App Link:- https://apps.apple.com/ph/app/globeone/id1555659963
@@ -62,7 +62,7 @@ Team standup meeting.
 Description: - Sport360 brings you the latest and most comprehensive sports coverage from around the world. From cricket to football, tennis to Formula One, to local UAE sports news, we cater to your every sporting need. As the leading sports news provider in the UAE and Gulf region, Sport360 covers every sport from every angle.
 App Link:-https://apps.apple.com/us/app/sport360-%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-360/id1028482194
 
-Roles and Responsibility:- 
+## Roles and Responsibility:- 
 
 Working with project manager, developer, and QA to build new feature and resolve technical issue.
 Upload app to app store.
@@ -70,7 +70,7 @@ Responsibility for Pull request from GIT Repository.
 Responsibility to organize the standup meeting.
 5.	
 
-PROFESSIONAL EXPERIENCE										
+## PROFESSIONAL EXPERIENCE										
 
 Company		:	Persistent System Limited
 Duration		: 	Mar 2022 to 31.7.2023
@@ -93,7 +93,7 @@ Total Experience	:	2.3 Years
 Designation		:	Mobile application developer
 
 
-TECHNICAL SKILLS											
+## TECHNICAL SKILLS											
 
 Domain		:	iOS
 Platform		:	iOS SDK	
@@ -102,7 +102,7 @@ Operating System	:	Unix, Linux, Windows
 Tools			:	XCode, Simulator, Terminal, GIT, SVN, JIRA, SourceTree.
 Others			: 	JSON, Core Data, SQLLite3, Facebook (SDK), Twitter (SDK), Cocoa Pods, 				Cocoa Touch.
 
-EXTRA ACTIVITIES											
+## EXTRA ACTIVITIES											
 
 Event organizing skill.
 Team organizing / Motivating.
@@ -110,7 +110,7 @@ Leadership quality.
 Good communication.
 Scrum master
 
-PROFESSIONAL DEGREE											
+## PROFESSIONAL DEGREE											
 
 B.Tech (ECE)		M.D University	Rohtak (Haryana)	2014	76.93 %	
 
@@ -118,7 +118,7 @@ B.Tech (ECE)		M.D University	Rohtak (Haryana)	2014	76.93 %
 
 
 
-PERSONAL VITAE												
+## PERSONAL VITAE												
 
 Name			: 	Imtiaz Ahmad
 Hobbies		: 	Learning Technology, Teaching, Listening to music.
@@ -126,7 +126,7 @@ Strength		: 	Positive attitude, Effective presentation, Smart working, crisis ma
 
 
 
-DECLARATION												
+## DECLARATION												
 
 I Imtiaz Ahmad hereby declared that the information given above is true of my knowledge and belief.
 
