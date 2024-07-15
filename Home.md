@@ -1,7 +1,7 @@
-## Imtiaz Ahmad                                                            	Mobile: +91 7032524942
-## 716/c Annasandrapalya					Email:[imtiazahmad211@gmail.com](mailto:imtiazahmad211@gmail.com)
-Vimanapur, Bengaluru
-Karnataka 560017
+## Imtiaz Ahmad                                                 Mobile: +91 7032524942
+### 716/c Annasandrapalya					Email:[imtiazahmad211@gmail.com](mailto:imtiazahmad211@gmail.com)
+### Vimanapur, Bengaluru
+### Karnataka 560017
 										
 
 ## CAREER OBJECTIVE												
