@@ -75,49 +75,49 @@ Roles and Responsibility, Teams size (3)
 
 ## PROFESSIONAL EXPERIENCE										
 
-Company		:	Amdocs and Persistent System Limited
-Duration		: 	Mar 2022 to Present
-Experience		:	2.4 Year
-Designation		:	Engineering Lead
+Company		        :	Amdocs and Persistent System Limited<br>
+Duration		: 	Mar 2022 to Present<br>
+Experience		:	2.4 Year<br>
+Designation		:	Engineering Lead<br>
 
-Company		:	Infogain India PVT LTD
-Duration		: 	Jun 2021 to 17 Mar 2022
-Experience		:	0.10 Year
-Designation		:	Consultant Development
+Company		        :	Infogain India PVT LTD<br>
+Duration		: 	Jun 2021 to 17 Mar 2022<br>
+Experience		:	0.10 Year<br>
+Designation		:	Consultant Development<br>
 
-Company		:	Techaffinity Global Services PVT LTD
-Duration		: 	Sep 2017 - Mar 2020
-Experience		:	2.4 Year
-Designation		:	Senior Software engineer
+Company		        :	Techaffinity Global Services PVT LTD<br>
+Duration		: 	Sep 2017 - Mar 2020<br>
+Experience		:	2.4 Year<br>
+Designation		:	Senior Software engineer<br>
 
-Company 		:	CompIndia Infotech PVT LTD
-Duration 		:	May 2015 – Sep 2017
-Experience		:	2.3 Years
-Designation		:	Mobile application developer
+Company 		:	CompIndia Infotech PVT LTD<br>
+Duration 		:	May 2015 – Sep 2017<br>
+Experience		:	2.3 Years<br>
+Designation		:	Mobile application developer<br>
 
 
 ## TECHNICAL SKILLS											
 
-Domain		:	iOS
-Platform		:	iOS SDK	
-Language		:	Swift UI, Swift, Objective-C, Flutter, Dart.
-Operating System	:	Unix, Linux, Windows
-Tools			:	XCode, Simulator, Terminal, GIT, SVN, JIRA, SourceTree.
+Domain		        :	iOS<br>
+Platform		:	iOS SDK<br>	
+Language		:	Swift UI, Swift, Objective-C, Flutter, Dart.<br>
+Operating System	:	Unix, Linux, Windows<br>
+Tools			:	XCode, Simulator, Terminal, GIT, SVN, JIRA, SourceTree.<br>
 Others			: 	JSON, Core Data, SQLLite3, Facebook (SDK), Twitter (SDK), Cocoa Pods, 				Cocoa Touch.
 
 ## EXTRA ACTIVITIES											
 
-Event organizing skill.
-Team organizing / Motivating.
-Leadership, encouraging team 
-Effective communication.
-Scrum master and Agile methodology
+Event organizing skill.<br>
+Team organizing / Motivating.<br>
+Leadership, encouraging team <br>
+Effective communication.<br>
+Scrum master and Agile methodology<br>
 Time estimation and story point
 
 ## PROFESSIONAL DEGREE											
 
-B.Tech (ECE)		M.D University	Rohtak (Haryana)	2014	76.93 %
-12th PCM		BSEB University	Patna, Bihar		2007   52.88 %
+B.Tech (ECE)		M.D University	Rohtak (Haryana)	2014	76.93 %<br>
+12th PCM		BSEB University	Patna, Bihar		2007   52.88 %<br>
 10th 			BSEB University	Patna Bihar		2005   67.27	
 
 
@@ -126,9 +126,9 @@ B.Tech (ECE)		M.D University	Rohtak (Haryana)	2014	76.93 %
 
 ## PERSONAL VITAE												
 
-Name			: 	Imtiaz Ahmad
-Hobbies		: 	Learning Technology, Teaching, Listening to music.
-Strength		: 	Positive attitude, Effective presentation, Smart working, crisis management.
+Name		: 	Imtiaz Ahmad<br>
+Hobbies		: 	Learning Technology, Teaching, Listening to music.<br>
+Strength	: 	Positive attitude, Effective presentation, Smart working, crisis management.
 
 
 
